@@ -1,0 +1,18 @@
+# Netlify / Cloudflare Pages: keeps your old Squarespace links working
+/home  /  301
+/cottages  /cottages.html  301
+/facilities  /facilities.html  301
+/gallery  /gallery.html  301
+/explore-wayanad  /wayanad.html  301
+/contact-us  /contact.html  301
+/moonlight  /restaurant.html  301
+/blog  /blog.html  301
+/around-tmm  /gallery.html#views  301
+/attractions  /wayanad.html  301
+/tmm-focus  /#photo-wall  301
+/blog/2018/11/we-are-turning-three  /blog/we-are-turning-three.html  301
+/blog/2015/12/happy-new-year  /blog/happy-new-year.html  301
+/blog/2015/12/merry-christmas  /blog/merry-christmas.html  301
+/blog/2015/11/we-are-open  /blog/we-are-open.html  301
+/blog/2015/11/04/official-website-launch  /blog/official-website-launch.html  301
+/blog/2015/10/17/we-are-shaping-up  /blog/we-are-shaping-up.html  301

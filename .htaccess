@@ -1,0 +1,20 @@
+# Apache: keeps your old Squarespace links working
+RewriteEngine On
+RewriteRule ^cottages/?$ /cottages.html [R=301,L]
+RewriteRule ^facilities/?$ /facilities.html [R=301,L]
+RewriteRule ^gallery/?$ /gallery.html [R=301,L]
+RewriteRule ^explore-wayanad/?$ /wayanad.html [R=301,L]
+RewriteRule ^contact-us/?$ /contact.html [R=301,L]
+RewriteRule ^moonlight/?$ /restaurant.html [R=301,L]
+RewriteRule ^blog/?$ /blog.html [R=301,L]
+RewriteRule ^around-tmm/?$ /gallery.html#views [R=301,L]
+RewriteRule ^attractions/?$ /wayanad.html [R=301,L]
+RewriteRule ^tmm-focus/?$ /#photo-wall [R=301,L]
+RewriteRule ^blog/2018/11/we-are-turning-three/?$ /blog/we-are-turning-three.html [R=301,L]
+RewriteRule ^blog/2015/12/happy-new-year/?$ /blog/happy-new-year.html [R=301,L]
+RewriteRule ^blog/2015/12/merry-christmas/?$ /blog/merry-christmas.html [R=301,L]
+RewriteRule ^blog/2015/11/we-are-open/?$ /blog/we-are-open.html [R=301,L]
+RewriteRule ^blog/2015/11/04/official-website-launch/?$ /blog/official-website-launch.html [R=301,L]
+RewriteRule ^blog/2015/10/17/we-are-shaping-up/?$ /blog/we-are-shaping-up.html [R=301,L]
+RewriteRule ^home/?$ / [R=301,L]
+ErrorDocument 404 /404.html
