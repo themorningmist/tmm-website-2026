@@ -6,16 +6,28 @@ code. Upload this whole folder to any web host and it works.
 BEFORE YOU UPLOAD — 2 THINGS TO DO
 ----------------------------------
 1) ADD YOUR PHOTOS (required)
-   Photos are not included in this folder. The easiest way to get all 149:
+   Photos are not included in this folder. They live in category folders:
+       images/rain-drops/   images/dew-drops/    images/ocean-waves/
+       images/around-tmm/   images/views/        images/wayanad/
+       images/photo-wall/   images/news/         images/site/
+   File names are the same as on your old site. (A few photos named
+   image-asset.jpeg have a number added, e.g. image-asset-2.jpeg, because
+   several share that name.) images/_image-map.csv lists every photo's old
+   and new location.
+
+   If you have NOT downloaded the photos yet:
        python3 download-images.py
-   (run it in this folder while your Squarespace site is still live). It
-   downloads every photo the site needs into "images", skipping any you
-   already have. If some fail, run it again. If you see certificate errors,
-   run:  python3 download-images.py --insecure
+   It fetches every photo from your Squarespace site straight into the right
+   folder (run it while Squarespace is still live). If some fail, run it
+   again. If you see certificate errors: python3 download-images.py --insecure
+
+   If you ALREADY have the photos in the old layout (long numbered folders
+   inside "images"):
+       python3 reorganize-images.py
+   It moves them into the category folders. No download needed. (Add --copy
+   to keep your originals.)
+
    Then run:  python3 check-images.py   to confirm nothing is missing.
-   (Why not wget? Squarespace loads many photos through JavaScript, so a
-   normal wget copy misses them. images/_image-urls.txt lists every photo
-   address if you prefer a download manager.)
    Tip: photos can be large. Before launch, resize them to about 2000px wide
    (for example with squoosh.app) to make the site load faster.
 
@@ -56,7 +68,7 @@ contact.html      Directions, road distances, map, contact and newsletter forms
 restaurant.html   Moonlight Restaurant
 blog.html + blog/ TMM News (6 posts)
 assets/           Styles, scripts, fonts (self-hosted), logo
-images/           YOUR PHOTOS GO HERE
+images/           Your photos, in category folders (see step 1)
 
 EDITING
 -------

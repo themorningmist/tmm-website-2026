@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.themorningmist.com/sitemap.xml
+Sitemap: https://www.themorningmist.in/sitemap.xml

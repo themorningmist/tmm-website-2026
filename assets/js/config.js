@@ -15,8 +15,8 @@
 window.TMM_CONFIG = {
   email: "info@themorningmist.com",
   endpoints: {
-    reservation: "",   // "Reserve Now" form on the Cottages page
-    contact: "",       // "Request Information" form on the Contact page
-    newsletter: ""     // Newsletter sign-up (footer and Contact page)
+    reservation: "https://formspree.io/f/mzegbgrk",   // "Reserve Now" form on the Cottages page
+    contact: "https://formspree.io/f/mzegbgrk",       // "Request Information" form on the Contact page
+    newsletter: "https://formspree.io/f/mzegbgrk"     // Newsletter sign-up (footer and Contact page)
   }
 };
