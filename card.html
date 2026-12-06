@@ -59,9 +59,12 @@ address{flex:none;font-style:normal;text-align:center;color:var(--muted);font-si
 address a{display:block}
 address svg{width:15px;height:15px;vertical-align:-2px;color:var(--amber);margin-right:3px}
 
-.photos{flex:1 1 90px;min-height:56px;max-height:240px;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:clamp(8px,1.5vh,12px) 16px 0}
+.photos{position:relative;flex:1 1 90px;min-height:56px;max-height:240px;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:clamp(8px,1.5vh,12px) 16px 0}
 .photos img{width:100%;height:100%;object-fit:cover;border-radius:14px;background:var(--mist);display:block}
 .photos img[data-missing]{visibility:hidden}
+.more{position:absolute;right:26px;bottom:10px;display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:999px;background:rgba(20,48,31,.86);color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.02em;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);transition:background .15s}
+.more svg{width:13px;height:13px}
+.more:hover,.more:active{background:var(--forest)}
 
 .save{flex:none;display:flex;align-items:center;justify-content:center;gap:8px;margin:clamp(8px,1.5vh,12px) 16px calc(clamp(10px,1.8vh,16px) + env(safe-area-inset-bottom));padding:clamp(9px,1.5vh,12px);border-radius:14px;background:var(--forest);color:#fff;font-weight:700;font-size:.88rem;letter-spacing:.03em}
 .save svg{width:18px;height:18px}
@@ -100,7 +103,7 @@ address svg{width:15px;height:15px;vertical-align:-2px;color:var(--amber);margin
   <nav class="links" aria-label="More ways to reach us">
     <a class="tile" href="mailto:info@themorningmist.in">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg>Email</a>
-    <a class="tile" href="https://www.themorningmist.com/">
+    <a class="tile" href="https://www.themorningmist.in/">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Website</a>
     <a class="tile" href="https://www.google.com/maps/search/?api=1&amp;query=The+Morning+Mist+Talappuzha+Mananthavady+Wayanad" target="_blank" rel="noopener">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>Directions</a>
@@ -116,7 +119,9 @@ address svg{width:15px;height:15px;vertical-align:-2px;color:var(--amber);margin
     </a>
   </address>
 
-  <div class="photos" id="photos" aria-hidden="true"></div>
+  <div class="photos" id="photos">
+    <a class="more" href="gallery.html">More photos <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
 
   <a class="save" href="the-morning-mist.vcf" download="The Morning Mist.vcf">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Save to contacts
@@ -128,10 +133,12 @@ address svg{width:15px;height:15px;vertical-align:-2px;color:var(--amber);margin
    (made by make-card-thumbs.py); if a small one is missing, the full photo is used. */
 (function () {
   var POOL = [
-    ["rdrops-1", "rain-drops/tmm_rdrops-001.jpg"], ["rdrops-2", "rain-drops/tmm_rdrops-005.jpg"],
-    ["ddrops-1", "dew-drops/tmm_ddrops-001.jpg"],  ["ddrops-2", "dew-drops/tmm_ddrops-007.jpg"],
-    ["owaves-1", "ocean-waves/tmm_owaves-004.jpg"], ["owaves-2", "ocean-waves/tmm_owaves-006.jpg"],
-    ["views-1", "views/tmm_views-001.jpg"], ["views-2", "views/tmm_views-007.jpg"]
+    ["rdrops-1", "rain-drops/tmm_rdrops-001.jpg"], ["rdrops-2", "rain-drops/tmm_rdrops-003.jpg"],
+    ["rdrops-3", "rain-drops/tmm_rdrops-005.jpg"], ["rdrops-4", "rain-drops/tmm_rdrops-007.jpg"],
+    ["ddrops-1", "dew-drops/tmm_ddrops-001.jpg"],  ["ddrops-2", "dew-drops/tmm_ddrops-005.jpg"],
+    ["ddrops-3", "dew-drops/tmm_ddrops-009.jpg"],  ["ddrops-4", "dew-drops/tmm_ddrops-013.jpg"],
+    ["owaves-1", "ocean-waves/tmm_owaves-004.jpg"], ["owaves-2", "ocean-waves/tmm_owaves-005.jpg"],
+    ["owaves-3", "ocean-waves/tmm_owaves-006.jpg"], ["owaves-4", "ocean-waves/tmm_owaves-007.jpg"]
   ];
   var box = document.getElementById("photos");
   if (!box) return;
