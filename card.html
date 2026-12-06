@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Morning Mist — Contact</title>
+<meta name="description" content="Contact The Morning Mist, Mananthavady, Wayanad.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#eef5cf">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/favicon.png">
+<link rel="preload" href="assets/fonts/opensans-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Open Sans";font-style:normal;font-weight:300 800;font-display:swap;src:url("assets/fonts/opensans-var-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"PT Serif";font-style:italic;font-weight:400;font-display:swap;src:url("assets/fonts/ptserif-italic-latin.woff2") format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122}
+:root{
+  --forest:#14301f;--forest-2:#1e4630;--lime:#abd123;--lime-soft:#eef5cf;--amber:#b85200;
+  --sand:#f7f5ee;--mist:#edf1e7;--ink:#1b2620;--muted:#5a665d;--line:#dde3d6;
+  --body:"Open Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--accent:"PT Serif",Georgia,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font-family:var(--body);color:var(--ink);background:var(--sand);display:flex;justify-content:center;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--lime);outline-offset:2px;border-radius:10px}
+.card{width:100%;max-width:440px;height:100vh;height:100dvh;overflow-y:auto;background:#fff;display:flex;flex-direction:column;animation:rise .5s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+.banner{flex:none;text-align:center;padding:calc(clamp(12px,2.6vh,26px) + env(safe-area-inset-top)) 20px clamp(8px,1.6vh,14px);background:linear-gradient(180deg,var(--lime-soft),#fff)}
+.banner img{display:block;margin:0 auto;height:clamp(62px,14vh,124px);width:auto;max-width:88%}
+.banner p{margin:clamp(4px,.8vh,8px) 0 0;font:italic .86rem/1.3 var(--accent);color:var(--amber)}
+
+.actions{flex:none;padding:6px 16px 0;display:grid;gap:clamp(7px,1.3vh,12px)}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:clamp(7px,1.3vh,12px)}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;border-radius:16px;font-weight:700;border:2px solid transparent;transition:transform .15s,background .15s}
+.btn:active{transform:scale(.98)}
+.btn svg{width:26px;height:26px;flex:none}
+.btn span{display:block;line-height:1.15;text-align:left}
+.btn b{display:block;font-size:.8rem;letter-spacing:.07em;text-transform:uppercase}
+.btn small{display:block;font-size:clamp(.9rem,4.4vw,1.02rem);font-weight:800;letter-spacing:.01em;white-space:nowrap}
+.main{padding:clamp(11px,2.1vh,17px) 8px}
+.call{background:var(--lime);color:var(--forest)}
+.wa{background:var(--forest);color:#fff}
+.alt{padding:clamp(9px,1.6vh,13px) 12px;border-color:var(--line);color:var(--forest);font-size:.96rem;background:#fff}
+.alt svg{width:21px;height:21px;color:var(--amber)}
+.alt em{font-style:normal;color:var(--muted);font-weight:600}
+
+.links{flex:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:clamp(8px,1.6vh,14px) 12px 0}
+.tile{display:flex;flex-direction:column;align-items:center;gap:4px;padding:clamp(7px,1.2vh,10px) 2px;border-radius:14px;background:var(--mist);color:var(--forest);font-size:.68rem;font-weight:700;letter-spacing:.02em;text-align:center}
+.tile svg{width:22px;height:22px}
+.tile:active{background:var(--lime-soft)}
+.tile{font-size:.68rem}
+.links{grid-template-columns:repeat(6,minmax(0,1fr))}
+.links .tile{grid-column:span 2}
+.links .tile:nth-child(n+4){grid-column:span 3}
+@media (max-width:379px){.alt{font-size:.84rem;gap:6px;white-space:nowrap}.alt svg{width:18px;height:18px}.main{gap:0;padding-left:6px;padding-right:6px}.main svg{display:none}.main span{text-align:center}}
+
+address{flex:none;font-style:normal;text-align:center;color:var(--muted);font-size:.8rem;line-height:1.4;padding:clamp(8px,1.5vh,12px) 26px 0}
+address a{display:block}
+address svg{width:15px;height:15px;vertical-align:-2px;color:var(--amber);margin-right:3px}
+
+.photos{flex:1 1 90px;min-height:56px;max-height:240px;display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:clamp(8px,1.5vh,12px) 16px 0}
+.photos img{width:100%;height:100%;object-fit:cover;border-radius:14px;background:var(--mist);display:block}
+.photos img[data-missing]{visibility:hidden}
+
+.save{flex:none;display:flex;align-items:center;justify-content:center;gap:8px;margin:clamp(8px,1.5vh,12px) 16px calc(clamp(10px,1.8vh,16px) + env(safe-area-inset-bottom));padding:clamp(9px,1.5vh,12px);border-radius:14px;background:var(--forest);color:#fff;font-weight:700;font-size:.88rem;letter-spacing:.03em}
+.save svg{width:18px;height:18px}
+
+@media (min-width:520px) and (min-height:640px){
+  body{align-items:center;background:linear-gradient(160deg,var(--mist),var(--sand))}
+  .card{height:min(100dvh - 40px,800px);border-radius:28px;box-shadow:0 2px 4px rgba(20,48,31,.06),0 26px 60px rgba(20,48,31,.16)}
+}
+@media (max-height:600px){.banner p{display:none}.tile{font-size:.64rem}}
+@media (prefers-reduced-motion:reduce){.card{animation:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+<main class="card">
+  <header class="banner">
+    <img src="assets/img/card-logo.png" alt="The Morning Mist Resort — You'll love the ambience. Talappuzha, Mananthavady, Wayanad" width="1200" height="512">
+  </header>
+
+  <section class="actions" aria-label="Call or message us">
+    <div class="row2">
+      <a class="btn main call" href="tel:+919656256000">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+        <span><b>Call</b><small>9656 256 000</small></span>
+      </a>
+      <a class="btn main wa" href="https://wa.me/919656256000?text=Hello%2C%20I%27d%20like%20to%20enquire%20about%20a%20stay%20at%20The%20Morning%20Mist." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5a8 8 0 0 1-11.9 7L4 20l1.5-4A8 8 0 1 1 20 11.5z"/><path d="M9 8.6c.3 3 2.5 5.4 5.6 6l1.2-1.4-1.9-1-.9.7a4 4 0 0 1-1.9-1.9l.7-.9-1-1.9L9 8.6z"/></svg>
+        <span><b>WhatsApp</b><small>9656 256 000</small></span>
+      </a>
+    </div>
+    <a class="btn alt" href="tel:+919656775600">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>
+      <span><em>Alternate number</em>&nbsp; 9656 775 600</span>
+    </a>
+  </section>
+
+  <nav class="links" aria-label="More ways to reach us">
+    <a class="tile" href="mailto:info@themorningmist.in">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18v12H3zM3 7l9 7 9-7"/></svg>Email</a>
+    <a class="tile" href="https://www.themorningmist.com/">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Website</a>
+    <a class="tile" href="https://www.google.com/maps/search/?api=1&amp;query=The+Morning+Mist+Talappuzha+Mananthavady+Wayanad" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/></svg>Directions</a>
+    <a class="tile" href="https://www.facebook.com/562329520570594" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8z"/></svg>Facebook</a>
+    <a class="tile" href="https://www.instagram.com/the__morningmist/" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></svg>@the__morningmist</a>
+  </nav>
+
+  <address>
+    <a href="https://www.google.com/maps/search/?api=1&amp;query=The+Morning+Mist+Talappuzha+Mananthavady+Wayanad" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/></svg>Near Govt. Engg. College, Talappuzha PO, Mananthavady, Wayanad, Kerala, India
+    </a>
+  </address>
+
+  <div class="photos" id="photos" aria-hidden="true"></div>
+
+  <a class="save" href="the-morning-mist.vcf" download="The Morning Mist.vcf">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 11l5 5 5-5M5 20h14"/></svg>Save to contacts
+  </a>
+</main>
+
+<script>
+/* Two random property photos on every load. Small versions live in images/card/
+   (made by make-card-thumbs.py); if a small one is missing, the full photo is used. */
+(function () {
+  var POOL = [
+    ["rdrops-1", "rain-drops/tmm_rdrops-001.jpg"], ["rdrops-2", "rain-drops/tmm_rdrops-005.jpg"],
+    ["ddrops-1", "dew-drops/tmm_ddrops-001.jpg"],  ["ddrops-2", "dew-drops/tmm_ddrops-007.jpg"],
+    ["owaves-1", "ocean-waves/tmm_owaves-004.jpg"], ["owaves-2", "ocean-waves/tmm_owaves-006.jpg"],
+    ["views-1", "views/tmm_views-001.jpg"], ["views-2", "views/tmm_views-007.jpg"]
+  ];
+  var box = document.getElementById("photos");
+  if (!box) return;
+  for (var i = POOL.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1)), t = POOL[i]; POOL[i] = POOL[j]; POOL[j] = t;
+  }
+  var picks = [POOL[0]];
+  for (var k = 1; k < POOL.length && picks.length < 2; k++) {
+    if (POOL[k][0].split("-")[0] !== picks[0][0].split("-")[0]) picks.push(POOL[k]);   // two different areas
+  }
+  picks.forEach(function (p) {
+    var img = new Image();
+    img.alt = ""; img.decoding = "async";
+    img.onerror = function () {
+      if (img.getAttribute("data-fallback")) { img.setAttribute("data-missing", ""); return; }
+      img.setAttribute("data-fallback", "1"); img.src = "images/" + p[1];
+    };
+    img.src = "images/card/" + p[0] + ".jpg";
+    box.appendChild(img);
+  });
+})();
+</script>
+</body>
+</html>
