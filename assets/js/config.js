@@ -13,7 +13,7 @@
    on any host, but a real endpoint is much better for guests.
 ------------------------------------------------------------------- */
 window.TMM_CONFIG = {
-  email: "info@themorningmist.com",
+  email: "info@themorningmist.in",
   endpoints: {
     reservation: "https://formspree.io/f/mzegbgrk",   // "Reserve Now" form on the Cottages page
     contact: "https://formspree.io/f/mzegbgrk",       // "Request Information" form on the Contact page
