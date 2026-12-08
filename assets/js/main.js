@@ -3,7 +3,7 @@
   "use strict";
   var $ = function (s, c) { return (c || document).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
-  var cfg = window.TMM_CONFIG || { email: "info@themorningmist.com", endpoints: {} };
+  var cfg = window.TMM_CONFIG || { email: "info@themorningmist.in", endpoints: {} };
 
   /* Header: solid after scrolling, mobile nav */
   var header = $(".site-header");
