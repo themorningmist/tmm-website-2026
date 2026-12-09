@@ -348,3 +348,6 @@ a.chip.active .count{background:rgba(255,255,255,.18);color:#fff}
 .gallery-section+.gallery-section{border-top:1px solid var(--line)}
 .gallery-section .sec-head{margin-bottom:22px}
 #photo-wall,#more-photos{scroll-margin-top:var(--header-h)}
+/* Brand name in running text: Life Savers, bold */
+.tmm-name{font-family:var(--display);font-weight:700;font-style:normal;font-size:1.07em;letter-spacing:.01em;white-space:nowrap;-webkit-text-stroke:.45px currentColor;paint-order:stroke fill}
+h1 .tmm-name,h2 .tmm-name,h3 .tmm-name,h4 .tmm-name{font-size:1em;-webkit-text-stroke:0;letter-spacing:inherit}
