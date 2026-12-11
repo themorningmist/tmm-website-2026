@@ -75,6 +75,19 @@ address svg{width:15px;height:15px;vertical-align:-2px;color:var(--amber);margin
 }
 @media (max-height:600px){.banner p{display:none}.tile{font-size:.64rem}}
 @media (prefers-reduced-motion:reduce){.card{animation:none}.btn{transition:none}}
+
+/* Photo background: fills the whole window. Phones: portrait pool photo (version B). Desktop: villas photo. */
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(238,245,207,.38),rgba(255,255,255,.28)),url("assets/img/card-bg-phone.jpg") center/cover no-repeat var(--mist)}
+.card{background:transparent}
+.banner{background:none}
+.tile{background:rgba(255,255,255,.86)}
+address,address a{color:var(--ink);font-weight:600;text-shadow:0 0 8px rgba(255,255,255,.9),0 0 2px rgba(255,255,255,.9)}
+@media (min-width:520px) and (min-height:640px){
+  body{background:none}
+  /* photo is enlarged and anchored left so the villas sit to the right of the card */
+  body::before{background:linear-gradient(rgba(20,48,31,.05),rgba(20,48,31,.05)),url("assets/img/card-bg-desktop.jpg") 0% 62%/auto 135% no-repeat var(--forest-2)}
+  .card{background:rgba(255,255,255,.64);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+}
 </style>
 </head>
 <body>

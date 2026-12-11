@@ -36,7 +36,7 @@ BEFORE YOU UPLOAD — 2 THINGS TO DO
    free form at Formspree, Basin or Getform and paste its URL for the
    reservation, contact and newsletter forms.
    Until you do, the forms open the visitor's email app with their details
-   filled in, addressed to info@themorningmist.com.
+   filled in, addressed to info@themorningmist.in.
    For newsletters, a service such as Mailchimp or Brevo can give you a form URL.
    (Note: on the old Squarespace site the newsletter box was not connected to
    any storage, so it was not collecting sign-ups.)
@@ -81,3 +81,25 @@ Life Savers (headings, as on your original site) and Open Sans (body) are
 included in assets/fonts, so there is no dependency on Google or Squarespace.
 The original navigation font (Proxima Nova, from Adobe Fonts) cannot be
 re-used outside Squarespace, so Open Sans is used instead.
+
+DIGITAL BUSINESS CARD (card.html)
+---------------------------------
+card.html is a one-screen contact card for a QR code / short link, e.g.
+https://www.themorningmist.in/card.html . It is not linked from the main site,
+is not in sitemap.xml, and asks search engines not to index it.
+
+  card.html                       the page (calls, WhatsApp with ready-typed
+                                  message, email, website, directions,
+                                  Facebook, Instagram, save to contacts)
+  the-morning-mist.vcf            "Save to contacts" file - keep next to card.html
+  assets/img/card-logo.png        banner logo
+  assets/img/card-bg-phone.jpg    soft photo behind the card on phones
+  assets/img/card-bg-desktop.jpg  photo behind the card on computer screens
+                                  (replace either file, keeping its name; how
+                                  strong the photo looks is set by the numbers
+                                  in the 'body::before' lines near the end of
+                                  card.html)
+  images/card/                    small copies of cottage photos (made by
+                                  make-card-thumbs.py)
+
+To change numbers, email or links, edit card.html (and the .vcf file).
