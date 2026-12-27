@@ -1,0 +1,22 @@
+/* Announcement banner (index.html). Shown only when assets/banner_text.txt has text. */
+.tmm-banner{position:absolute;top:0;left:0;right:0;z-index:110;background:var(--lime,#abd123);color:var(--forest,#14301f);
+  font-family:"Open Sans",system-ui,sans-serif;font-weight:700;font-size:clamp(.95rem,.9rem + .3vw,1.1rem);line-height:1.2;
+  height:var(--banner-h,44px);display:flex;align-items:center;overflow:hidden;box-shadow:0 1px 0 rgba(20,48,31,.25);cursor:default}
+.tmm-banner__track{display:flex;flex:none;width:max-content;min-width:200%;will-change:transform;animation:tmm-marquee var(--banner-dur,30s) linear infinite}
+.tmm-banner__item{flex:none;min-width:50%;padding:0 3.5rem 0 0;white-space:nowrap}
+.tmm-banner.is-paused .tmm-banner__track{animation-play-state:paused}
+@media (hover:hover){.tmm-banner:hover .tmm-banner__track{animation-play-state:paused}}
+@keyframes tmm-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+/* Make room for the banner: it scrolls away with the page, the fixed header follows it up */
+html.has-banner .site-header{top:var(--hdr-top,0px)}
+html.has-banner .hero__inner{padding-top:calc(var(--header-h) + 60px + var(--banner-h,44px))}
+@media (max-width:860px){html.has-banner .nav{top:calc(var(--hdr-top,0px) + var(--header-h))}}
+
+/* People who prefer no motion: static, wrapped, centred text */
+@media (prefers-reduced-motion:reduce){
+  .tmm-banner{height:auto;min-height:44px;padding:.5rem var(--gutter,20px);justify-content:center;text-align:center}
+  .tmm-banner__track{animation:none;min-width:0;width:auto}
+  .tmm-banner__item{white-space:normal;min-width:0;padding:0}
+  .tmm-banner__item[aria-hidden]{display:none}
+}

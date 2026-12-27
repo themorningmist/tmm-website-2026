@@ -103,3 +103,16 @@ is not in sitemap.xml, and asks search engines not to index it.
                                   make-card-thumbs.py)
 
 To change numbers, email or links, edit card.html (and the .vcf file).
+
+ANNOUNCEMENT BANNER (home page)
+-------------------------------
+assets/banner_text.txt controls a scrolling banner across the top of index.html.
+  - File empty (or only blank lines): no banner is shown.
+  - File has text: the banner appears and scrolls. Several lines are joined
+    with a bullet between them. Plain text only (HTML tags are shown as typed).
+  - Save the file as UTF-8 so symbols and emoji display correctly.
+  - To turn it off again, delete the text and save the file empty.
+Hovering with a mouse pauses it; on a phone, tapping it pauses/resumes it.
+Visitors who have "reduce motion" switched on see the text still, not scrolling.
+Files: assets/banner_text.txt, assets/css/banner.css, assets/js/banner.js
+(only index.html loads them).
